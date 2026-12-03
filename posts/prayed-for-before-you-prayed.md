@@ -1,6 +1,11 @@
-# Prayed For Before You Prayed — Blog Post
-
-Dec 3, 2026 · @Tolu
+---
+title: "Prayed For Before You Prayed"
+date: 2026-12-03
+topic: prayer
+tags: [john, prayer, praying-scripture, trust, remembrance]
+excerpt: "Reading John 17, I saw that Jesus prayed for me before I existed. That changes how I understand my security, and how I should pray for those entrusted to me."
+translation: ESV
+---
 
 ## A Phrase I Couldn't Stop Seeing
 
@@ -34,7 +39,7 @@ If you want to watch this intercession operate in real time, Luke 22:31–32 is 
 
 "Simon, Simon, behold, Satan demanded to have you, that he might sift you like wheat — but *I have prayed for you* that your faith may not fail. And when you have turned again, strengthen your brothers."
 
-Look at the tenses. The sifting is coming; the prayer has already happened. Jesus' defense of Peter wasn't deployed mid-crisis — it was filed in advance. The help was timed to a need that hadn't arrived yet. This is "grace in time of need" seen from the supply side: the reason it lands on schedule is that the request went in early.
+Look at the tenses. The sifting is coming; the prayer has already happened. Jesus' defence of Peter wasn't deployed mid-crisis — it was filed in advance. The help was timed to a need that hadn't arrived yet. This is "grace in time of need" seen from the supply side: the reason it lands on schedule is that the request went in early.
 
 Now look at what the prayer did *not* do, because this is where the comfort gets real instead of sentimental. It didn't stop the sifting — Satan got his sieve. It didn't prevent the failure — Peter denied Jesus three times that very night, exactly as predicted. What the prayer secured was the *return*: "when you have turned again" — not if. The prayer didn't make Peter unsinkable. It made him un-losable.
 
