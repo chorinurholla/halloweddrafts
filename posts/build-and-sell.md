@@ -1,6 +1,11 @@
-# Build and Sell — Blog Post
-
-Dec 24, 2026 · @Tolu
+---
+title: "Build and Sell"
+date: 2026-12-24
+topic: work
+tags: [work, creation, psalms, john, identity]
+excerpt: "I tested my build-and-sell theory of success against Genesis 1:28 and found it needed surgery: becoming comes first, and the harvest was never mine to manufacture."
+translation: ESV
+---
 
 ## A Thought That Dropped While I Was Reading About Change
 
@@ -10,7 +15,7 @@ It struck deep. And as it settled, it pulled me somewhere I didn’t expect: Gen
 
 Here’s why. I’ve carried a working theory for years that success in life comes down to two skills — the skill to *build* and the skill to *sell*. Make something of value; get it into people’s hands. And standing there with the Genesis command in one hand and my two-skill theory in the other, I wondered: is “build and sell” just my modern translation of “be fruitful and multiply”? Had Scripture been carrying my business philosophy all along, in older language?
 
-It’s the kind of connection that feels electric when it lands. But I’ve written before about borrowed philosophy — ideas we inherit and baptize without testing — so I knew what I owed this one: not a frame on the wall, but an audit. Take the thought to the text and let Scripture affirm what’s true in it, and correct what isn’t.
+It’s the kind of connection that feels electric when it lands. But I’ve written before about borrowed philosophy — ideas we inherit and baptise without testing — so I knew what I owed this one: not a frame on the wall, but an audit. Take the thought to the text and let Scripture affirm what’s true in it, and correct what isn’t.
 
 It did both. That’s what this post is — the audit, with the verdict I didn’t fully expect.
 
@@ -30,7 +35,7 @@ So far, the thought held. Then came the correction.
 
 First, the part of “build and sell” that survives the audit: Genesis 1:28 really is a productive mandate. “Be fruitful and multiply, fill the earth and subdue it” is a commission to generate and extend — given before the Fall and never cancelled by it. Work has creational dignity. Building is squarely inside the spirit of the command. No correction needed there.
 
-The surgery was on “sell” as the match for “multiply.” When Scripture talks multiplication, it’s almost never transactional at the root. It’s *generative* — seed producing seed, life producing life, blessing producing blessing. The movement isn’t exchange; it’s overflow. So the more faithful pairing is probably **build and give** — or build and *spread* — with selling as one honorable form of the spreading, not the definition of it. Commerce can carry multiplication. It just isn’t what multiplication *is*.
+The surgery was on “sell” as the match for “multiply.” When Scripture talks multiplication, it’s almost never transactional at the root. It’s *generative* — seed producing seed, life producing life, blessing producing blessing. The movement isn’t exchange; it’s overflow. So the more faithful pairing is probably **build and give** — or build and *spread* — with selling as one honourable form of the spreading, not the definition of it. Commerce can carry multiplication. It just isn’t what multiplication *is*.
 
 And there’s a deeper risk I had to name in my own thinking: reading Genesis 1:28 as a success formula at all. The verse is a *blessing* and a *commission* spoken over people made in God’s image — not a two-skill technique for achieving. Compress it into “build and sell” and you can keep the skills while losing both the source (the blessing) and the purpose (stewardship under God). And skills without the becoming that Psalm 1 and 2 Peter describe produce a recognizable modern figure: a very successful tree with shallow roots. Impressive canopy. One real storm.
 
