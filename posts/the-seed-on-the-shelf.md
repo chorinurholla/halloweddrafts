@@ -1,6 +1,11 @@
-# The Seed on the Shelf — Blog Post
-
-Dec 27, 2026 · @Tolu
+---
+title: "The Seed on the Shelf"
+date: 2026-12-27
+topic: inner-life
+tags: [john, trust, identity, rest]
+excerpt: "I'd been feeling heavy and below my capacity, and I kept consuming perspective. John 12:24-25 gave me a diagnosis I didn't want: a seed kept on the shelf stays alone."
+translation: ESV
+---
 
 ## A Season I’ll Be Honest About
 
@@ -24,7 +29,7 @@ John 12 is the hinge of the whole Gospel. Mary has just anointed Jesus for buria
 
 He is not dispensing a motivational principle. He is explaining His own death. The grain that falls into the earth is, first and before anything else, *Jesus Himself* — buried, and bearing much fruit on the other side of a tomb. The principle is cruciform before it is ever applicable to you or me.
 
-That ordering matters enormously for how we hold it. “Die to multiply” sold as a productivity insight is the verse with its heart cut out. This isn’t a technique Jesus recommends; it’s the pattern by which God brings life — demonstrated at infinite cost before it was ever taught at a conference. When I apply it to my own becoming, I’m not borrowing a hack. I’m being invited into the same shape of life my Savior walked, by a Savior who walked it first.
+That ordering matters enormously for how we hold it. “Die to multiply” sold as a productivity insight is the verse with its heart cut out. This isn’t a technique Jesus recommends; it’s the pattern by which God brings life — demonstrated at infinite cost before it was ever taught at a conference. When I apply it to my own becoming, I’m not borrowing a hack. I’m being invited into the same shape of life my Saviour walked, by a Saviour who walked it first.
 
 Which means I should expect it to cost something. Patterns of the cross always do.
 
@@ -50,7 +55,7 @@ Two more honest guardrails from inside the chapter itself.
 
 First: Jesus felt the weight too. Three verses later He says, “Now is my soul troubled. And what shall I say? ‘Father, save me from this hour’? But for this purpose I have come to this hour” (v. 27). He names the heaviness out loud — and walks in anyway. You are not required to feel nothing. Even the Grain felt the ground coming. The invitation is to bring the weight to the Father honestly, not to perform a serenity the Son Himself didn’t perform.
 
-Second: not everything hard is a holy burial. The seed principle is about what you *surrender*, not about passively waiting in the dirt — so don’t spiritualize every stall and setback into “God is burying me.” Some hard things need prayer and surrender; some need ordinary, practical action this week. Wisdom is knowing which pile you’re looking at, and the shelf loves to disguise itself as patient trust.
+Second: not everything hard is a holy burial. The seed principle is about what you *surrender*, not about passively waiting in the dirt — so don’t spiritualise every stall and setback into “God is burying me.” Some hard things need prayer and surrender; some need ordinary, practical action this week. Wisdom is knowing which pile you’re looking at, and the shelf loves to disguise itself as patient trust.
 
 ## Grace Meets You in the Ground
 
