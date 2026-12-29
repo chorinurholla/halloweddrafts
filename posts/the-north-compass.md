@@ -1,18 +1,23 @@
-# The North Compass — Blog Post
-
-Dec 29, 2026 · @Tolu
+---
+title: "The North Compass"
+date: 2026-12-29
+topic: ideas
+tags: [gospel, identity, integrity, trust]
+excerpt: "With churches diverging so widely, I asked what gospel Jesus actually preached. Galatians gave me a test of substance rather than style, and a compass with four points."
+translation: ESV
+---
 
 ## A Question I Kept Circling
 
 If you’ve visited enough churches in the last few years, you’ve noticed what I’ve noticed: the landscape has quietly diverged.
 
-In one gathering, the message orbits prosperity — breakthrough, increase, the life upgrade God supposedly owes the faithful. In another, the service is polished and warm, and yet something I grew up assuming was essential is simply absent: there is no altar call, no moment where anyone is invited to respond to anything. Elsewhere, different emphases again — each house with its own center of gravity, each confident in its approach.
+In one gathering, the message orbits prosperity — breakthrough, increase, the life upgrade God supposedly owes the faithful. In another, the service is polished and warm, and yet something I grew up assuming was essential is simply absent: there is no altar call, no moment where anyone is invited to respond to anything. Elsewhere, different emphases again — each house with its own centre of gravity, each confident in its approach.
 
-I’m not writing this from a judgment seat. I’m writing it because the variety finally pushed a question to the surface of my mind that I couldn’t put back down:
+I’m not writing this from a judgement seat. I’m writing it because the variety finally pushed a question to the surface of my mind that I couldn’t put back down:
 
 *Shouldn’t our north compass — the fixed point every church and every believer navigates by — be built around the gospel Jesus Himself preached?*
 
-Not the gospel as my tradition flavored it. Not the version that draws the biggest crowd this decade. The one *He* preached. Which immediately raised the prior question, the one I realized I’d never answered precisely despite years in church: what gospel *did* Christ actually preach while He was on earth?
+Not the gospel as my tradition flavored it. Not the version that draws the biggest crowd this decade. The one *He* preached. Which immediately raised the prior question, the one I realised I’d never answered precisely despite years in church: what gospel *did* Christ actually preach while He was on earth?
 
 So I went and did the work. Here’s what I found — and the diagnostic it left me with.
 
@@ -32,7 +37,7 @@ Paul gives the church its permanent calibration tool in Galatians 1:6–7, and i
 
 The Galatians hadn’t denied Christ. They’d *added* to Him — law-keeping stapled onto faith, a small supplement, surely an improvement. Paul’s verdict: “a different gospel.” Not a slightly enhanced version of the same one. A replacement. Adding conditions to a message of grace doesn’t upgrade it; it dissolves it, because grace-plus-anything is no longer grace. Galatians 2:21 states what’s at stake in one terrible sentence: “If righteousness were through the law, *then Christ died for no purpose*.”
 
-Notice what kind of test this gives us — and what kind it doesn’t. It’s a test of **substance, not style**. It doesn’t adjudicate music, liturgy, service length, or whether a church formalizes its response moment as an altar call. Style varies legitimately. The test asks one thing: *does this house’s message still center on what Christ accomplished, received by faith?* Or has something been stapled on — performance, formulas, seed-money mechanics, a lifestyle gospel — that quietly shifts the weight off the finished work?
+Notice what kind of test this gives us — and what kind it doesn’t. It’s a test of **substance, not style**. It doesn’t adjudicate music, liturgy, service length, or whether a church formalises its response moment as an altar call. Style varies legitimately. The test asks one thing: *does this house’s message still centre on what Christ accomplished, received by faith?* Or has something been stapled on — performance, formulas, seed-money mechanics, a lifestyle gospel — that quietly shifts the weight off the finished work?
 
 And here’s where the test touches the deepest nerve, the thing I keep writing about on this blog: the gospel is grace *in time of need*. “The word is near you, in your mouth and in your heart” (Romans 10:8) — rescue as close as a cry, for “everyone who calls on the name of the Lord.” That’s the treasure every addition endangers. Staple conditions onto grace and you’ve moved the help away from the needy — turned a rescue into wages, pushed the throne of grace back behind a turnstile. The reason addition *replaces* rather than improves is that the whole point of the original was that the needy could reach it.
 
@@ -44,7 +49,7 @@ So what does the needle actually point toward? Tracing the apostolic preaching, 
 
 **2. Wide invitation, particular doctrine.** God “desires all people to be saved” (1 Timothy 2:4) — so the church should be wider in welcome than most of us are comfortable with. But the method is unapologetically particular: “one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all” (vv. 5–6). Broad arms, narrow door. Churches drift when they reverse it — narrow arms, broad door.
 
-**3. Judgment and grace in the same announcement.** Revelation 14:6–7 calls it “an eternal gospel,” and its content startled me: “Fear God and give him glory, for the hour of his judgment has come.” The same truth is good news to some and terror to others. A message that edits out judgment to stay pleasant hasn’t made the gospel kinder — it’s trimmed the very thing that makes grace *news*. Nobody treasures a rescue from nothing.
+**3. Judgement and grace in the same announcement.** Revelation 14:6–7 calls it “an eternal gospel,” and its content startled me: “Fear God and give him glory, for the hour of his judgement has come.” The same truth is good news to some and terror to others. A message that edits out judgement to stay pleasant hasn’t made the gospel kinder — it’s trimmed the very thing that makes grace *news*. Nobody treasures a rescue from nothing.
 
 **4. Fruit you can see.** The gospel came to Thessalonica “not only in word, but also in power and in the Holy Spirit and with full conviction” — and produced a church whose changed lives “sounded forth” the message before they said anything (1 Thessalonians 1:5–8). Authentic conversion is visible. If a message consistently produces consumers rather than transformed people, that’s compass data too.
 
@@ -52,13 +57,13 @@ So what does the needle actually point toward? Tracing the apostolic preaching, 
 
 Now the guardrails — because a post like this can curdle into something Jesus never commissioned: a hunting license.
 
-**This is not a search for the “wrong” church.** Galatians 2 shows the pillars — Peter, James, John, Paul — recognizing different lanes carrying the same truth: unity without uniformity. Judge the gospel content, not whether a congregation matches your preferred format. A church with no altar call may be calling for response in ten quieter ways; a church that preaches blessing may still have the cross at its center. The diagnostic is for substance. Run it slowly and charitably.
+**This is not a search for the “wrong” church.** Galatians 2 shows the pillars — Peter, James, John, Paul — recognising different lanes carrying the same truth: unity without uniformity. Judge the gospel content, not whether a congregation matches your preferred format. A church with no altar call may be calling for response in ten quieter ways; a church that preaches blessing may still have the cross at its centre. The diagnostic is for substance. Run it slowly and charitably.
 
 **Even pillars drift.** The same chapter shows Peter — Peter! — withdrawing from Gentile tables under social pressure, and Paul confronting him publicly because “their conduct was not in step with the truth of the gospel” (2:14). If the rock of the apostles could drift under the gaze of the wrong audience, no church is above it — and neither am I. Which is the real point: the examination is always double-edged. *Does their practice flow from the gospel?* travels with *does mine?*
 
 **And name the drift mechanism honestly.** Galatians 1:10: “Am I now seeking the approval of man, or of God?... If I were still trying to please man, I would not be a servant of Christ.” A church, like a person, drifts toward whatever it fixes its gaze on — and many of the trends that prompted this post are plausibly just that: approval-seeking, giving people what they want instead of what they need. The correction isn’t contempt. It’s gaze management — the same discipline Proverbs demands of an individual heart, running at congregational scale.
 
-So where does the compass live? Not in a denomination, and not in this post. It lives in you, rooted in Scripture deeply enough to recognize the gospel when you hear it — and in a life that preaches it. The Thessalonians’ changed lives were their sermon. Yours is too, whichever church you sit in.
+So where does the compass live? Not in a denomination, and not in this post. It lives in you, rooted in Scripture deeply enough to recognise the gospel when you hear it — and in a life that preaches it. The Thessalonians’ changed lives were their sermon. Yours is too, whichever church you sit in.
 
 ---
 
